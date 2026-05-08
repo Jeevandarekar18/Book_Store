@@ -1,0 +1,232 @@
+*{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:linear-gradient(to right,#ef4444,#b91c1c);
+      padding:20px;
+    }
+
+    /* ================= CONTAINER ================= */
+
+    .container{
+      width:100%;
+      max-width:1100px;
+      background:#fff;
+      border-radius:25px;
+      overflow:hidden;
+      display:flex;
+      min-height:650px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    /* ================= LEFT SIDE ================= */
+
+    .left-side{
+      flex:1;
+      background:linear-gradient(to bottom right,#ef4444,#991b1b);
+      color:#fff;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      padding:40px;
+      text-align:center;
+    }
+
+    .left-side h1{
+      font-size:48px;
+      margin-bottom:20px;
+    }
+
+    .left-side p{
+      line-height:1.8;
+      margin-bottom:30px;
+      font-size:17px;
+    }
+
+    .left-side img{
+      width:100%;
+      max-width:350px;
+    }
+
+    /* ================= RIGHT SIDE ================= */
+
+    .right-side{
+      flex:1;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:40px;
+    }
+
+    .register-box{
+      width:100%;
+      max-width:450px;
+    }
+
+    .register-box h2{
+      font-size:40px;
+      margin-bottom:10px;
+      color:#111827;
+    }
+
+    .register-box p{
+      color:#6b7280;
+      margin-bottom:30px;
+    }
+
+    /* ================= INPUT BOX ================= */
+
+    .input-box{
+      margin-bottom:18px;
+    }
+
+    .input-box label{
+      display:block;
+      margin-bottom:8px;
+      font-weight:500;
+      color:#111827;
+    }
+
+    .input-box input{
+      width:100%;
+      padding:15px;
+      border:none;
+      outline:none;
+      background:#f3f4f6;
+      border-radius:10px;
+      font-size:15px;
+      transition:0.3s;
+    }
+
+    .input-box input:focus{
+      background:#fff;
+      border:2px solid #ef4444;
+    }
+
+    /* ================= BUTTON ================= */
+
+    .register-btn{
+      width:100%;
+      padding:15px;
+      background:#ef4444;
+      color:#fff;
+      border:none;
+      border-radius:10px;
+      font-size:16px;
+      cursor:pointer;
+      transition:0.3s;
+      margin-top:10px;
+    }
+
+    .register-btn:hover{
+      background:#dc2626;
+    }
+
+    /* ================= TERMS ================= */
+
+    .terms{
+      margin-top:15px;
+      font-size:14px;
+      color:#6b7280;
+    }
+
+    .terms a{
+      color:#ef4444;
+      text-decoration:none;
+      font-weight:500;
+    }
+
+    /* ================= SOCIAL ================= */
+
+    .social-text{
+      text-align:center;
+      margin:25px 0 20px;
+      color:#6b7280;
+    }
+
+    .social-icons{
+      display:flex;
+      justify-content:center;
+      gap:20px;
+    }
+
+    .social-icons a{
+      width:50px;
+      height:50px;
+      background:#f3f4f6;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-decoration:none;
+      font-size:22px;
+      transition:0.3s;
+    }
+
+    .social-icons a:hover{
+      background:#ef4444;
+      color:#fff;
+      transform:translateY(-5px);
+    }
+
+    /* ================= LOGIN LINK ================= */
+
+    .login-link{
+      text-align:center;
+      margin-top:25px;
+      color:#6b7280;
+    }
+
+    .login-link a{
+      text-decoration:none;
+      color:#ef4444;
+      font-weight:600;
+    }
+
+    /* ================= RESPONSIVE ================= */
+
+    @media(max-width:900px){
+
+      .container{
+        flex-direction:column;
+      }
+
+      .left-side{
+        display:none;
+      }
+
+    }
+
+
+ .back-home{
+
+position:absolute;
+top:30px;
+left:40px;
+
+text-decoration:none;
+color:white;
+
+font-size:20px;
+font-weight:600;
+
+transition:0.3s;
+
+z-index:1000;
+
+}
+
+.back-home:hover{
+
+transform:translateX(-5px);
+
+}

@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookStore</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+  <!-- <div class="container mt-5">
+    <h1 class="text-center mb-4">Welcome to the BookStore</h1>
+    <div class="row">
+      <div class="col-md-4">
+        <div class="card mb-4">
+          <img src="book1.jpg" class="card-img-top" alt="Book 1">
+          <div class="card-body">
+            <h5 class="card-title">Book Title 1</h5>
+            <p class="card-text">Author: Author Name 1</p>
+            <p class="card-text">Price: $19.99</p>
+            <a href="#" class="btn btn-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card mb-4">
+          <img src="book2.jpg" class="card-img-top" alt="Book 2">
+          <div class="card-body">
+            <h5 class="card-title">Book Title 2</h5>
+            <p class="card-text">Author: Author Name 2</p>
+            <p class="card-text">Price: $24.99</p>
+            <a href="#" class="btn btn-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card mb-4">
+          <img src="book3.jpg" class="card-img-top" alt="Book 3">
+          <div class="card-body">
+            <h5 class="card-title">Book Title 3</h5>
+            <p class="card-text">Author: Author Name 3</p>
+            <p class="card-text">Price: $14.99</p>
+            <a href="#" class="btn btn-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div> -->
+
+  <nav class="navbar">
+
+    <div class="logo" onclick="window.location.href='index.html'">
+      B<span>OO</span>KS
+    </div>
+
+   
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="audio-book.html">AudioBooks</a></li>
+      <li><a href="author.html">Authors</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li class="mobile-only"><a href="reg.html">Sign Up</a></li>
+      <li class="mobile-only"><a href="lo"></a><button class="btn">Get Started</button></li>
+    </ul>
+
+    <div class="nav-right">
+      <a href="reg.html" class="login">Sign Up!!</a>
+      <a href="login.html" class="btnn">
+      Get Started
+      </a>
+    </div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+    
+      ☰
+    
+    </div>
+  </nav>
+
+
+  <section class="hero">
+
+    <div class="hero-text">
+
+      <h1>
+        Discover Your Next <span>Favorite Book</span>
+      </h1>
+
+      <p>
+        Explore thousands of books from different categories,
+        authors and genres. Read anywhere anytime with the best
+        online bookstore experience.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="bookspage.html" class="shop-btn">Shop Now</a>
+        <a href="bookspage.html" class="read-btn">Explore More</a>
+      </div>
+
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1000&auto=format&fit=crop" alt="">
+    </div>
+
+  </section>
+
+  <!-- ================= SEARCH ================= -->
+
+  <section class="search-section">
+
+    <div class="search-box">
+
+      <input type="text" placeholder="Search books, authors, categories...">
+
+      <button>Search</button>
+
+    </div>
+
+  </section>
+
+  <!-- ================= CATEGORIES ================= -->
+
+  <section class="categories">
+
+    <h2 class="section-title">
+      Popular Categories
+    </h2>
+
+    <div class="category-container">
+
+      <div class="category-card">
+        <div class="emoji">📖</div>
+        <h3>Fiction</h3>
+        <p>Explore amazing fictional stories.</p>
+      </div>
+
+      <div class="category-card">
+        <div class="emoji">💻</div>
+        <h3>Programming</h3>
+        <p>Learn coding and development.</p>
+      </div>
+
+      <div class="category-card">
+        <div class="emoji">🧠</div>
+        <h3>Self Growth</h3>
+        <p>Improve yourself everyday.</p>
+      </div>
+
+      <div class="category-card">
+        <div class="emoji">🔬</div>
+        <h3>Science</h3>
+        <p>Discover the world of science.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= FEATURED BOOKS ================= -->
+
+  <section class="books">
+
+    <h2 class="section-title">
+      Featured Books
+    </h2>
+
+    <div class="book-container">
+
+      <div class="book-card">
+
+        <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=1000&auto=format&fit=crop" alt="">
+
+        <div class="book-info">
+
+          <h3>Atomic Habits</h3>
+
+          <p class="author">
+            James Clear
+          </p>
+
+          <div class="price">
+            ₹499
+          </div>
+
+        <button class="cart-btn" onclick="addToCart(
+        'Atomic Habits',
+        'James Clear',
+        499,
+        'https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=1000&auto=format&fit=crop'
+        )">
+          Add To Cart
+        </button>
+
+        </div>
+
+      </div>
+
+      <div class="book-card">
+
+        <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?q=80&w=1000&auto=format&fit=crop" alt="">
+
+        <div class="book-info">
+
+          <h3>Rich Dad Poor Dad</h3>
+
+          <p class="author">
+            Robert Kiyosaki
+          </p>
+
+          <div class="price">
+            ₹399
+          </div>
+
+          <button class="cart-btn" onclick="addToCart(
+          'Rich Dad Poor Dad',
+          'Robert Kiyosaki',
+          399,
+          'https://images.unsplash.com/photo-1516979187457-637abb4f9353?q=80&w=1000&auto=format&fit=crop'
+          )">
+            Add To Cart
+          </button>
+
+        </div>
+
+      </div>
+
+      <div class="book-card">
+
+        <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?q=80&w=1000&auto=format&fit=crop" alt="">
+
+        <div class="book-info">
+
+          <h3>Clean Code</h3>
+
+          <p class="author">
+            Robert C. Martin
+          </p>
+
+          <div class="price">
+            ₹599
+          </div>
+
+          <button class="cart-btn" onclick="addToCart(
+          'Clean Code',
+          'Robert C. Martin',
+          599,
+          'https://images.unsplash.com/photo-1495446815901-a7297e633e8d?q=80&w=1000&auto=format&fit=crop'
+          )">
+            Add To Cart
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= NEWSLETTER ================= -->
+
+  <section class="newsletter">
+
+    <div class="newsletter-box">
+
+      <h2>
+        Subscribe Newsletter
+      </h2>
+
+      <p>
+        Get latest books and offers directly in your inbox.
+      </p>
+
+      <div class="newsletter-input">
+
+        <input type="email" placeholder="Enter your email" id="newsletterEmail">
+
+        <button onclick="subscribeNewsletter()">
+          Subscribe
+        </button>
+
+        
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+
+ <footer class="footer">
+
+<div class="footer-container">
+
+    <!-- LOGO -->
+
+    <div class="footer-box">
+
+        <h2 class="footer-logo">
+
+            B<span>OO</span>KS
+
+        </h2>
+
+        <p>
+
+            Discover thousands of amazing books,
+            audiobooks, and authors from around
+            the world.
+
+        </p>
+
+    </div>
+
+    <!-- QUICK LINKS -->
+
+    <div class="footer-box">
+
+        <h3>Quick Links</h3>
+
+        <a href="index.html">Home</a>
+        <a href="bookspage.html">Books</a>
+        <a href="author.html">Authors</a>
+        <a href="audio-book.html">AudioBooks</a>
+
+    </div>
+
+    <!-- CATEGORIES -->
+
+    <div class="footer-box">
+
+        <h3>Categories</h3>
+
+        <a href="#">Programming</a>
+        <a href="#">Finance</a>
+        <a href="#">Biography</a>
+        <a href="#">Science</a>
+
+    </div>
+
+    <!-- CONTACT -->
+
+    <div class="footer-box">
+
+        <h3>Contact</h3>
+
+        <p>Email: books@gmail.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Mumbai, India</p>
+
+    </div>
+
+</div>
+
+<hr>
+
+<div class="footer-bottom">
+
+<p>
+
+© 2026 BOOKS. All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+
+
+
+
+
+</body>
+<script src="script.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</html>

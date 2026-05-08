@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>AudioBooks - BOOKS</title>
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f5f5;
+color:#111827;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+width:100%;
+padding:20px 8%;
+background:#fff;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo{
+font-size:40px;
+font-weight:700;
+COLOR:#111827;
+}
+
+.logo span{
+color:#ef4444;
+}
+
+.nav-links{
+display:flex;
+gap:40px;
+list-style:none;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#111827;
+font-size:16px;
+transition:0.3s;
+font-weight:500;
+}
+
+.nav-links a:hover{
+color:#ef4444;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+padding:80px 8%;
+text-align:center;
+}
+
+.hero h1{
+font-size:70px;
+margin-bottom:20px;
+}
+
+.hero span{
+color:#ef4444;
+}
+
+.hero p{
+font-size:20px;
+color:#6b7280;
+max-width:700px;
+margin:auto;
+line-height:1.8;
+}
+
+/* ================= AUDIOBOOKS ================= */
+
+.audio-container{
+padding:50px 8%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.audio-card{
+background:#fff;
+border-radius:20px;
+overflow:hidden;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.audio-card:hover{
+transform:translateY(-10px);
+}
+
+.audio-card img{
+width:100%;
+height:300px;
+object-fit:cover;
+}
+
+.audio-content{
+padding:25px;
+}
+
+.audio-content h3{
+font-size:28px;
+margin-bottom:10px;
+}
+
+.audio-content p{
+color:#6b7280;
+margin-bottom:15px;
+}
+
+.audio-content audio{
+width:100%;
+margin-bottom:20px;
+}
+
+.listen-btn{
+display:inline-block;
+padding:14px 30px;
+background:#ef4444;
+color:#fff;
+text-decoration:none;
+border-radius:10px;
+transition:0.3s;
+}
+
+.listen-btn:hover{
+background:#dc2626;
+}
+
+/* ================= FEATURES ================= */
+
+.features{
+padding:80px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:50px;
+margin-bottom:60px;
+}
+
+.feature-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.feature-card{
+background:#fff;
+padding:40px 30px;
+border-radius:20px;
+text-align:center;
+}
+
+.feature-card h3{
+margin:20px 0;
+font-size:26px;
+}
+
+.feature-card p{
+color:#6b7280;
+line-height:1.7;
+}
+
+/* ================= FOOTER ================= */
+
+.footer{
+background:#111827;
+color:#fff;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:45px;
+}
+
+.nav-links{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+<div class="logo">
+
+B<span>OO</span>KS
+
+</div>
+
+<ul class="nav-links">
+
+<li>
+<a href="index.html">Home</a>
+</li>
+
+<li>
+<a href="bookspage.html">Books</a>
+</li>
+
+<li>
+<a href="about.html">About</a>
+</li>
+
+<li>
+<a href="contact.html">Contact</a>
+</li>
+
+</ul>
+
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+<h1>
+
+Explore <span>AudioBooks</span>
+
+</h1>
+
+<p>
+
+Listen to your favorite books anytime, anywhere. Enjoy learning and storytelling with our premium audiobook collection.
+
+</p>
+
+</section>
+
+<!-- ================= AUDIOBOOK CARDS ================= -->
+
+<section class="audio-container">
+
+<!-- CARD 1 -->
+
+<div class="audio-card">
+
+<img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=1000&auto=format&fit=crop">
+
+<div class="audio-content">
+
+<h3>Atomic Habits</h3>
+
+<p>By James Clear</p>
+
+<audio controls class="audio-player">
+
+<source src="atomic.mp3"
+type="audio/mpeg">
+
+</audio>
+
+<button class="listen-btn"
+
+onclick="listenNow(
+'Atomic Habits',
+'James Clear',
+'atomic.mp3',
+'https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=1000&auto=format&fit=crop'
+)">
+
+Listen Now
+
+</button>
+
+</div>
+
+</div>
+
+<!-- CARD 2 -->
+
+<div class="audio-card">
+
+<img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?q=80&w=1000&auto=format&fit=crop">
+
+<div class="audio-content">
+
+<h3>Rich Dad Poor Dad</h3>
+
+<p>By Robert Kiyosaki</p>
+
+<audio controls class="audio-player">
+
+<source src="richdad.mp3"
+type="audio/mpeg">
+
+</audio>
+
+<button class="listen-btn"
+
+onclick="listenNow(
+'Rich Dad Poor Dad',
+'Robert Kiyosaki',
+'richdad.mp3',
+'https://images.unsplash.com/photo-1516979187457-637abb4f9353?q=80&w=1000&auto=format&fit=crop'
+)">
+
+Listen Now
+
+</button>
+
+</div>
+
+</div>
+
+<!-- CARD 3 -->
+
+<div class="audio-card">
+
+<img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?q=80&w=1000&auto=format&fit=crop">
+
+<div class="audio-content">
+
+<h3>Clean Code lesson 1</h3>
+
+<p>By Robert C. Martin</p>
+
+<audio controls class="audio-player">
+
+<source src="clean.mp3"
+type="audio/mpeg">
+
+</audio>
+
+<button class="listen-btn"
+
+onclick="listenNow(
+'Clean Code lesson 1',
+'Robert C. Martin',
+'clean.mp3',
+'https://images.unsplash.com/photo-1495446815901-a7297e633e8d?q=80&w=1000&auto=format&fit=crop'
+)">
+
+Listen Now
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FEATURES ================= -->
+
+<section class="features">
+
+<h2 class="section-title">
+
+Why AudioBooks?
+
+</h2>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<h3>🎧 Listen Anywhere</h3>
+
+<p>
+
+Enjoy audiobooks while traveling, working, or relaxing at home.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h3>⚡ Save Time</h3>
+
+<p>
+
+Learn and enjoy books even while multitasking during your day.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h3>📱 Mobile Friendly</h3>
+
+<p>
+
+Access your favorite audiobooks on all devices anytime.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+<p>
+
+© 2026 BOOKS. All Rights Reserved.
+
+</p>
+
+</footer>
+
+</body>
+
+<script>
+
+/* =====================================
+   LISTEN NOW
+===================================== */
+
+function listenNow(title, author, audio, image){
+
+    // CREATE AUDIOBOOK OBJECT
+
+    const audiobook = {
+
+        title: title,
+        author: author,
+        audio: audio,
+        image: image
+
+    };
+
+    // SAVE TO LOCAL STORAGE
+
+    localStorage.setItem(
+        "currentAudioBook",
+        JSON.stringify(audiobook)
+    );
+
+    // OPEN PLAYER PAGE
+
+    window.location.href =
+    "listenpage.html";
+
+}
+
+
+
+/* =====================================
+   SELECT ALL AUDIOS
+===================================== */
+
+const audios =
+document.querySelectorAll(".audio-player");
+
+/* =====================================
+   AUTO PAUSE OTHERS
+===================================== */
+
+audios.forEach(audio => {
+
+    audio.addEventListener("play", () => {
+
+        audios.forEach(otherAudio => {
+
+            // PAUSE OTHER AUDIOS
+
+            if(otherAudio !== audio){
+
+                otherAudio.pause();
+
+            }
+
+        });
+
+    });
+
+});
+
+</script>
+</html>
